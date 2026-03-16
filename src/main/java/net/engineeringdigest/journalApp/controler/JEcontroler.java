@@ -26,6 +26,14 @@ public class JEcontroler {
         return  true;
 
     }
+    @DeleteMapping("id/{myId}")
+    public JournalEntry dje(@PathVariable Long myId){
+        return journalEntry.remove(myId);
+    }
+    @PutMapping("id{id}")
+    public JournalEntry uje(@PathVariable Long id,@RequestBody JournalEntry myEntry ){
+       return journalEntry.put(id, myEntry);
+    }
 
 
 }
